@@ -11,6 +11,9 @@
 	margin: 0 auto;
 	display: flex;
 	justify-content: center;
+
+	position: sticky;
+	bottom: 1rem;
 }
 
 .heading-navigator-block__content {

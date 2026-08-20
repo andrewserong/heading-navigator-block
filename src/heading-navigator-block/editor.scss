@@ -4,6 +4,8 @@
  * Replace them with your own styles or remove the file completely.
  */
 
-// .wp-block-create-block-heading-navigator-block {
-// 	border: 1px dotted #f00;
-// }
+.wp-block-create-block-heading-navigator-block {
+	// Reset so that in a block editor, the block is not sticky and does not overlap other blocks.
+	position: unset;
+	bottom: unset;
+}
