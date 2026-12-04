@@ -3,3 +3,9 @@
 	position: unset;
 	bottom: unset;
 }
+
+.heading-navigator-block__content {
+	// Also, reset to ensure it is visible;
+	opacity: 1 !important;
+	transform: translateY(0) !important;
+}

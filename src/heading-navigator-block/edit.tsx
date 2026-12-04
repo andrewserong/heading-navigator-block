@@ -52,7 +52,11 @@ export default function Edit( { attributes } ) {
 					spacingProps.className,
 					colorProps.className
 				) }
-				style={ { ...borderProps.style, ...spacingProps.style, ...colorProps.style } }
+				style={ {
+					...borderProps.style,
+					...spacingProps.style,
+					...colorProps.style,
+				} }
 			>
 				<span
 					className="heading-navigator-block__button"

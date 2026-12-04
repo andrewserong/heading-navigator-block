@@ -5,11 +5,7 @@
 		"checkJs": true,
 		"jsx": "preserve",
 		"target": "esnext",
-		"moduleResolution": "bundler",
+		"moduleResolution": "bundler"
 	},
-	"include": [
-		"src/**/*.ts",
-		"src/**/*.tsx",
-		"global.d.ts"
-	]
+	"include": [ "src/**/*.ts", "src/**/*.tsx", "global.d.ts" ]
 }
