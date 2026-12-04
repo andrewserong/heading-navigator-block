@@ -91,12 +91,23 @@ if ( ! function_exists( 'heading_navigator_block_inner_attributes' ) ) {
 <div
 	<?php echo get_block_wrapper_attributes(); ?>
 	data-wp-interactive="heading-navigator-block"
+	data-wp-on-document--scroll="callbacks.pageScrolled"
+	data-wp-on-document--load="callbacks.initHeadings"
 >
-	<div <?php echo heading_navigator_block_inner_attributes( $attributes ); ?>>
-		<span class="heading-navigator-block__button">
+	<div
+		<?php echo heading_navigator_block_inner_attributes( $attributes ); ?>
+		data-wp-class--visible="state.visible"
+	>
+		<span
+			class="heading-navigator-block__button"
+			data-wp-on--click="actions.scrollUp"
+		>
 			<?php echo wp_get_icon( 'core/chevron-up', array( 'size' => 24 ) ); ?>
 		</span>
-		<span class="heading-navigator-block__button">
+		<span
+			class="heading-navigator-block__button"
+			data-wp-on--click="actions.scrollDown"
+		>
 			<?php echo wp_get_icon( 'core/chevron-down', array( 'size' => 24 ) ); ?>
 		</span>
 	</div>

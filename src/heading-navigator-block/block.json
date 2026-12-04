@@ -64,7 +64,8 @@
 				"color": true,
 				"fontSize": true
 			}
-		}
+		},
+		"interactivity": true
 	},
 	"selectors": {
 		"border": ".heading-navigator-block__content"
@@ -74,5 +75,5 @@
 	"editorStyle": "file:./index.css",
 	"style": "file:./style-index.css",
 	"render": "file:./render.php",
-	"viewScript": "file:./view.js"
+	"viewScriptModule": "file:./view.js"
 }

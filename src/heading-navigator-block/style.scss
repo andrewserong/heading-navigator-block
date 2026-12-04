@@ -1,27 +1,38 @@
-/**
- * The following styles get applied both on the front of your site
- * and in the editor.
- *
- * Replace them with your own styles or remove the file completely.
- */
-
 .wp-block-create-block-heading-navigator-block {
 	color: #fff;
 	padding: 2px;
-	margin: 0 auto;
+	margin: 0 auto !important;
+	max-width: 100% !important;
 	display: flex;
 	justify-content: center;
 
-	position: sticky;
+	position: fixed;
 	bottom: 1rem;
+	width: 100%;
+	z-index: 10000;
 }
 
 .heading-navigator-block__content {
 	background-color: #333;
+	border-radius: 5px;
 	display: flex;
+	opacity: 0;
+
+	transition: opacity 0.5s, transform 0.5s;
+	transform: translateY(100px);
+
+	&.visible {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 
 .heading-navigator-block__button {
+	display: flex;
+	align-items: center;
+	padding: 0.5em 0.75em;
+	cursor: pointer;
+
 	svg {
 		fill: currentColor;
 	}
