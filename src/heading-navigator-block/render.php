@@ -98,17 +98,17 @@ if ( ! function_exists( 'heading_navigator_block_inner_attributes' ) ) {
 		<?php echo heading_navigator_block_inner_attributes( $attributes ); ?>
 		data-wp-class--visible="state.visible"
 	>
-		<span
+		<button
 			class="heading-navigator-block__button"
 			data-wp-on--click="actions.scrollUp"
 		>
 			<?php echo wp_get_icon( 'core/chevron-up', array( 'size' => 24 ) ); ?>
-		</span>
-		<span
+		</button>
+		<button
 			class="heading-navigator-block__button"
 			data-wp-on--click="actions.scrollDown"
 		>
 			<?php echo wp_get_icon( 'core/chevron-down', array( 'size' => 24 ) ); ?>
-		</span>
+		</button>
 	</div>
 </div>

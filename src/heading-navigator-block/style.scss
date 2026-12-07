@@ -7,6 +7,7 @@
 	justify-content: center;
 
 	position: fixed;
+	left: 0;
 	bottom: 1rem;
 	width: 100%;
 	z-index: 10000;
@@ -36,4 +37,13 @@
 	svg {
 		fill: currentColor;
 	}
+}
+
+:where(.heading-navigator-block__button) {
+	// Button reset
+	color: inherit;
+	border: none;
+	background: none;
+	appearance: none;
+	-webkit-appearance: none;
 }
