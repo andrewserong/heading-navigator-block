@@ -21,7 +21,6 @@ Markdown parsed.
 2. Activate the plugin through the 'Plugins' screen in WordPress.
 3. Add the Heading Navigator Block to a post or page for one-off usage. Or, add to a single post template for it to appear on all posts.
 
-
 == Frequently Asked Questions ==
 
 = Can I use it anywhere? =

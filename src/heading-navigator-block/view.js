@@ -12,9 +12,8 @@ const { state, callbacks } = store( 'heading-navigator-block', {
 	},
 	callbacks: {
 		initHeadings: () => {
-			const headingElements = document.querySelectorAll(
-				'.wp-block-heading'
-			);
+			const headingElements =
+				document.querySelectorAll( '.wp-block-heading' );
 
 			const headingPositions = new Map();
 
