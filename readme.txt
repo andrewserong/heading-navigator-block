@@ -6,7 +6,7 @@ Stable tag:        0.1.0
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
-A block that renders a floating button UI to allow users to navigate up and down a post via its headings.
+A simple block that renders a floating button UI at the bottom of the screen for navigating up and down the page via headings.
 
 == Description ==
 
@@ -17,23 +17,20 @@ Markdown parsed.
 
 == Installation ==
 
-This section describes how to install the plugin and get it working.
-
-e.g.
-
 1. Upload the plugin files to the `/wp-content/plugins/heading-navigator-block` directory, or install the plugin through the WordPress plugins screen directly.
-1. Activate the plugin through the 'Plugins' screen in WordPress
+2. Activate the plugin through the 'Plugins' screen in WordPress.
+3. Add the Heading Navigator Block to a post or page for one-off usage. Or, add to a single post template for it to appear on all posts.
 
 
 == Frequently Asked Questions ==
 
-= A question that someone might have =
+= Can I use it anywhere? =
 
-An answer to that question.
+Yes, but you'll likely need to add it to any template where you'll want it to appear.
 
-= What about foo bar? =
+= Does it matter where on the page or template I put the controls? =
 
-Answer to foo bar dilemma.
+Not really, except that where you place it will influence where the controls appear for a user tabbing through a page. Some options include either at the bottom of a post or page, or at the bottom of a template. My personal preference is just above the footer area, so that it's easy for someone to get back to the top if they want to.
 
 == Screenshots ==
 
@@ -47,9 +44,3 @@ directory take precedence. For example, `/assets/screenshot-1.png` would win ove
 
 = 0.1.0 =
 * Release
-
-== Arbitrary section ==
-
-You may provide arbitrary sections, in the same format as the ones above. This may be of use for extremely complicated
-plugins where more information needs to be conveyed that doesn't fit into the categories of "description" or
-"installation." Arbitrary sections will be shown below the built-in sections outlined above.

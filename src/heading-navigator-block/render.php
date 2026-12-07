@@ -100,12 +100,14 @@ if ( ! function_exists( 'heading_navigator_block_inner_attributes' ) ) {
 	>
 		<button
 			class="heading-navigator-block__button"
+			aria-label="<?php esc_attr_e( 'Scroll to the previous heading', 'heading-navigator-block' ) ?>"
 			data-wp-on--click="actions.scrollUp"
 		>
 			<?php echo wp_get_icon( 'core/chevron-up', array( 'size' => 24 ) ); ?>
 		</button>
 		<button
 			class="heading-navigator-block__button"
+			aria-label="<?php esc_attr_e( 'Scroll to the next heading', 'heading-navigator-block' ) ?>"
 			data-wp-on--click="actions.scrollDown"
 		>
 			<?php echo wp_get_icon( 'core/chevron-down', array( 'size' => 24 ) ); ?>

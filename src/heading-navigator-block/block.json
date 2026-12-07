@@ -6,7 +6,7 @@
 	"title": "Heading Navigator Block",
 	"category": "design",
 	"icon": "button",
-	"description": "Example block scaffolded with Create Block tool.",
+	"description": "Add floating buttons to allow users to navigate up and down the page via headings",
 	"example": {},
 	"attributes": {},
 	"supports": {

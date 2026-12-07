@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Heading Navigator Block
- * Description:       Example block scaffolded with Create Block tool.
+ * Description:       A simple block that renders a floating button UI at the bottom of the screen for navigating up and down the page via headings.
  * Version:           0.1.0
- * Requires at least: 6.8
+ * Requires at least: 7.1
  * Requires PHP:      7.4
  * Author:            The WordPress Contributors
  * License:           GPL-2.0-or-later
