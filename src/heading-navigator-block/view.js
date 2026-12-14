@@ -1,6 +1,6 @@
 import { store, getContext } from '@wordpress/interactivity';
 
-const POSITION_THRESHOLD = 5;
+const POSITION_THRESHOLD = 100;
 
 // In seconds, this value will be converted to ms in code below.
 const DISPLAY_TIMEOUT = 3;
@@ -20,7 +20,10 @@ const { state, callbacks } = store( 'heading-navigator-block', {
 			const headingPositions = new Map();
 
 			headingElements.forEach( ( heading, index ) => {
-				headingPositions.set( heading.offsetTop, heading );
+				const top = heading.getBoundingClientRect()?.top + window.scrollY;
+				if ( Number.isFinite( top ) ) {
+					headingPositions.set( top, heading );
+				}
 			} );
 
 			state.headings = headingPositions;
@@ -65,7 +68,6 @@ const { state, callbacks } = store( 'heading-navigator-block', {
 
 			if ( headingAbove ) {
 				const heading = state.headings.get( headingAbove );
-				console.log( 'trying to scroll up to', heading );
 				heading?.scrollIntoView( { behavior: 'smooth' } );
 				return;
 			}
