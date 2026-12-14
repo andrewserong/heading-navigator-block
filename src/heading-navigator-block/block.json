@@ -8,7 +8,11 @@
 	"icon": "button",
 	"description": "Add floating buttons to allow users to navigate up and down the page via headings",
 	"example": {},
-	"attributes": {},
+	"attributes": {
+		"delay": {
+			"type": "number"
+		}
+	},
 	"supports": {
 		"html": false,
 		"align": true,
@@ -51,6 +55,7 @@
 				"blockGap": true
 			}
 		},
+		"shadow": true,
 		"typography": {
 			"fontSize": true,
 			"lineHeight": true,
@@ -68,7 +73,7 @@
 		"interactivity": true
 	},
 	"selectors": {
-		"border": ".heading-navigator-block__content"
+		"root": ".heading-navigator-block__content"
 	},
 	"textdomain": "heading-navigator-block",
 	"editorScript": "file:./index.js",

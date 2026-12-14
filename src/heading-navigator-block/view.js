@@ -1,7 +1,9 @@
-import { store } from '@wordpress/interactivity';
+import { store, getContext } from '@wordpress/interactivity';
 
 const POSITION_THRESHOLD = 5;
-const DISPLAY_TIMEOUT = 3000;
+
+// In seconds, this value will be converted to ms in code below.
+const DISPLAY_TIMEOUT = 3;
 
 let debouncedTimeoutId;
 
@@ -24,12 +26,28 @@ const { state, callbacks } = store( 'heading-navigator-block', {
 			state.headings = headingPositions;
 		},
 		pageScrolled: ( event ) => {
+			clearTimeout( debouncedTimeoutId );
 			state.visible = true;
 
-			clearTimeout( debouncedTimeoutId );
+			const context = getContext();
+
+			let delay = Number( context.delay );
+
+			if ( ! Number.isFinite( delay ) ) {
+				delay = DISPLAY_TIMEOUT;
+			}
+
+			// Convert from seconds to ms.
+			delay = delay * 1000;
+
+			// Setting to zero makes it stay visible once it's shown.
+			if ( delay <= 0 ) {
+				return;
+			}
+
 			debouncedTimeoutId = window.setTimeout( () => {
 				state.visible = false;
-			}, DISPLAY_TIMEOUT );
+			}, delay );
 		},
 	},
 	actions: {

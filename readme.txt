@@ -1,7 +1,7 @@
 === Heading Navigator Block ===
 Contributors:      Andrew Serong
 Tags:              block
-Tested up to:      6.8
+Tested up to:      7.2
 Stable tag:        0.1.0
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -10,10 +10,7 @@ A simple block that renders a floating button UI at the bottom of the screen for
 
 == Description ==
 
-This is the long description. No limit, and you can use Markdown (as well as in the following sections).
-
-For backwards compatibility, if this section is missing, the full length of the short description will be used, and
-Markdown parsed.
+This is similar to a "back to top" button, but is designed to be useful for long block posts or pages with numerous headings, as a way to more easily navigate up and down the page. It hides away when not scrolling the page, so that it doesn't get in the way, and it reveals itself when you do scroll.
 
 == Installation ==
 

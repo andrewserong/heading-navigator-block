@@ -10,13 +10,6 @@
  * @see https://github.com/WordPress/gutenberg/blob/trunk/docs/reference-guides/block-api/block-metadata.md#render
  */
 
-wp_interactivity_state(
-	'heading-navigator-block',
-	array(
-
-	)
-);
-
 if ( ! function_exists( 'heading_navigator_block_inner_attributes' ) ) {
 	function heading_navigator_block_inner_attributes( $attributes ) {
 		$border_styles = array();
@@ -86,11 +79,18 @@ if ( ! function_exists( 'heading_navigator_block_inner_attributes' ) ) {
 	}
 }
 
+$delay = $attributes['delay'] ?? 3;
+
+if ( ! is_numeric( $delay ) ) {
+	$delay = 3;
+}
+
 ?>
 
 <div
 	<?php echo get_block_wrapper_attributes(); ?>
 	data-wp-interactive="heading-navigator-block"
+	data-wp-context='{ "delay": <?php esc_attr_e( $delay ) ?> }'
 	data-wp-on-document--scroll="callbacks.pageScrolled"
 	data-wp-on-document--load="callbacks.initHeadings"
 >
