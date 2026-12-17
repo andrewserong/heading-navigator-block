@@ -15,7 +15,7 @@
 	},
 	"supports": {
 		"html": false,
-		"align": true,
+		"align": [ "wide", "full" ],
 		"color": {
 			"__experimentalSkipSerialization": true,
 			"text": true,

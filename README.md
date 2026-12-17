@@ -8,6 +8,6 @@ This is currently just a scaffolded plugin, and I'll gradually build it out over
 
 * [x] Try using the interactivity API for the logic
 * [ ] Add justification controls so that it can be center, left, or right aligned
-* [ ] Double-check all the block supports are safely outputting their styles
-* [ ] Add some button-reset CSS and switch the icons to buttons
+* [x] Double-check all the block supports are safely outputting their styles
+* [x] Add some button-reset CSS and switch the icons to buttons
 * [ ] Add settings to control how the floating UI is shown or hidden

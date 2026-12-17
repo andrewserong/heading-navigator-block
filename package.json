@@ -1,8 +1,8 @@
 {
 	"name": "heading-navigator-block",
 	"version": "0.1.0",
-	"description": "Example block scaffolded with Create Block tool.",
-	"author": "The WordPress Contributors",
+	"description": "A simple block that renders a floating button UI at the bottom of the screen for navigating up and down the page via headings.",
+	"author": "Andrew Serong",
 	"license": "GPL-2.0-or-later",
 	"main": "build/index.js",
 	"scripts": {
